@@ -12,4 +12,4 @@
 **问题解决:** [在这里找到了解决办法](http://blog.csdn.net/qq275436459/article/details/47132133)
 
 ### 3. WebView加载网页内容
-设置`WebView.getSettings().setDomStorageEnabled(true)`, 将请求得到的网页body, css, js等组合到一起, 通过`WebView.loadData(String, String, String)`显示出来, 避免各种格式问题以及网页大小和手机屏幕不匹配的问题.
+设置`WebView.getSettings().setDomStorageEnabled(true)`, 将请求得到的网页body, css, js等组合到一起,隐藏header, 再通过`WebView.loadData(String, String, String)`显示出来, 避免各种格式问题以及网页大小和手机屏幕不匹配的问题.
