@@ -56,18 +56,18 @@
 
 ***
 
-## **4. 获取发过干货的日期 http://gank.io/api/day/history
+## **4. 获取发过干货的日期 http://gank.io/api/day/history**
 
 ***
 
-## **5. 搜索API http://gank.io/api/search/query/listview/category/Android/count/10/page/1 
+## **5. 搜索API http://gank.io/api/search/query/listview/category/Android/count/10/page/1**
 
  * category 后面可接受参数 all | Android | iOS | 休息视频 | 福利 | 拓展资源 | 前端 | 瞎推荐 | App
  * count 最大50
 
-## **6. 获取某几日网站数据 http://gank.io/api/history/content/2/1
+## **6. 获取某几日网站数据 http://gank.io/api/history/content/2/1**
  *  2 代表每页2 个数据，1 代表：取第一页数据
 
 ***
 
-## **7. 获取某一日网站数据 http://gank.io/api/history/content/day/2016/05/11
+## **7. 获取某一日网站数据 http://gank.io/api/history/content/day/2016/05/11**
