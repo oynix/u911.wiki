@@ -36,3 +36,28 @@
 **其他类型(ios, 前端等)与之同理.**
 
 ***
+
+**## 2. 随机数据：http://gank.io/api/random/data/分类/个数**
+
+参数说明
+
+* 数据类型：福利 | Android | iOS | 休息视频 | 拓展资源 | 前端
+* 个数： 数字，大于0
+
+***
+
+**## 3. 某一类别的所有干货: http://gank.io/api/data/category/count_per_page/page**
+
+参数说明
+ * category 类别 福利 | Android | iOS | 休息视频 | 拓展资源 | 前端
+ * count_per_page  每页数据的数量
+ * page 取第几页
+例如, http://gank.io/api/data/Android/10/1 表示每10条数据分一页, 取第1页的数据
+
+
+**## 4. 获取发过干货的日期 http://gank.io/api/day/history
+
+**## 5. 搜索API http://gank.io/api/search/query/listview/category/Android/count/10/page/1 
+
+ * category 后面可接受参数 all | Android | iOS | 休息视频 | 福利 | 拓展资源 | 前端 | 瞎推荐 | App
+ * count 最大50
