@@ -2,17 +2,21 @@
 > 官方网站说的比较详细和具体,我没有一一去试.下面依据我的理解,简单说明一下项目中会用到的几个API.其他API如若有需要请仔细研读上面链接内容.
 
 按照内容类型区分, 一共分为6种
-1. [Buckets](#Buckets)
-2. [Projects](#Projects)
-3. [Shots](#Shots)
-4. [Teams](#Teams)
-5. [Users](#Users)
-6. [Jobs](#Jobs)
+> 目录
+>  1. [Buckets](#Buckets)
+>  2. [Projects](#Projects)
+>  3. [Shots](#Shots)
+>  4. [Teams](#Teams)
+>  5. [Users](#Users)
+>  6. [Jobs](#Jobs)
 
 <h2 id="Shots">Shots</h2>
+
+### (一) shot
+
 1. 获取所有的shot
 
- > 请求方式 : GET /shots
+ > 请求方式 : GET/shots
 
  **参数**
 
@@ -24,9 +28,23 @@ date|date|**限制`timeframe`为一个指定的日期,周,月,或者年.格式�
 sort|string|**该参数有以下几个可能值:**"<br>a. comments(评论)<br>b. recent(最近)<br>c. views(查看)<br>**默认时按照受欢迎度排序**
 
 2. 获取某个具体的shot
+> 请求方式 GET /shots/:id
 3. 创建一个新的shot
+> 暂时用不上, 有需再撰
 4. 更新一个已存在的shot
+> 暂时用不上, 有需再撰
 5. 删除一个已存在的shot
+> 暂时用不上, 有需再撰
+
+### (二) 获取某个shot的attachments
+> 请求方式 GET /shots/:id/attachments
+### (三) 获取某个shot的buckets
+> 请求方式 GET /shots/:id/buckets
+### (四) 获取某个shot的comments
+### (五) 获取某个shot的likes
+### (六) 获取某个shot的projects
+### (七) 获取某个shot的rebounds
+
 <h2 id="Buckets">Buckets</h2>
 暂无
 <h2 id="Projects">Projects</h2>
